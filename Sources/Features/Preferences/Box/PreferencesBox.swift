@@ -12,7 +12,7 @@ class PreferencesBox: NSBox {
     private var defaultDelegate: StandardUserPreferencesBoxDataSource
     private var checkboxes: [CommonPrefs.Name: PreferencesCheckbox]
 
-    var delegate: PreferencesBoxDataSource?
+    weak var delegate: PreferencesBoxDataSource?
 
     init(title: String) {
         defaultDelegate = StandardUserPreferencesBoxDataSource()

@@ -7,7 +7,7 @@
 //
 
 class AlignmentPanel: NSView, PreferencesPanelDataSource {
-    var delegate: PreferencesBoxDataSource? {
+    weak var delegate: PreferencesBoxDataSource? {
         didSet {
             fileNameCaseAlignmentBox.delegate = delegate
             userDefinedAlignRulesBox.delegate = delegate

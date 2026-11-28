@@ -7,7 +7,7 @@
 //
 
 class FilePreferencesComparisonPanel: NSView, PreferencesPanelDataSource {
-    var delegate: PreferencesBoxDataSource? {
+    weak var delegate: PreferencesBoxDataSource? {
         didSet {
             for view in stackView.views {
                 if let delegate,

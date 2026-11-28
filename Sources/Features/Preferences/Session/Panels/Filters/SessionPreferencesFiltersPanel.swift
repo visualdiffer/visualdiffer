@@ -7,7 +7,7 @@
 //
 
 class SessionPreferencesFiltersPanel: NSView, PreferencesPanelDataSource {
-    var delegate: PreferencesBoxDataSource? {
+    weak var delegate: PreferencesBoxDataSource? {
         didSet {
             filterBox.delegate = delegate
         }

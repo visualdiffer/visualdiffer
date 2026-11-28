@@ -6,7 +6,7 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
-protocol PreferencesBoxDataSource {
+protocol PreferencesBoxDataSource: AnyObject {
     func preferenceBox(
         _ preferencesBox: PreferencesBox,
         boolForKey key: CommonPrefs.Name
