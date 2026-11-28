@@ -5,27 +5,28 @@
         <description>VisualDiffer</description>
         <language>en</language>
         <item>
-            <title>Version 2.2.2</title>
+            <title>Version 2.2.3</title>
             <description>
                 <![CDATA[
-                <h1 id="v222">v2.2.2</h1>
+                <h1 id="v223">v2.2.3</h1>
 
 <h3 id="bug-fixes">🐛 Bug Fixes</h3>
 
 <ul>
-  <li>File Compare: avoid clipped wrapped text at some widths (<a href="https://github.com/visualdiffer/visualdiffer/commit/9f40887bdf208e241c24b4725f0c9bdb7af8cf4b">9f40887</a>)</li>
+  <li>Pre-select the exact file that needs to be granted access, thanks to <a href="https://github.com/0xced">0xced</a> (<a href="https://github.com/visualdiffer/visualdiffer/commit/ab3fe3957af71e6b98ff452fab3aea524a952625">ab3fe39</a>)</li>
+  <li>General: avoid leaking session preferences windows (<a href="https://github.com/visualdiffer/visualdiffer/commit/c8c8d8cf57b35db2cd5dc8b8e2df23d6f3ea8b36">c8c8d8c</a>)</li>
 </ul>
 
                 ]]>
             </description>
-            <pubDate>Mon, 16 November 2026 00:00:00 +0100</pubDate>
-            <sparkle:version>2.2.2</sparkle:version>
-            <sparkle:shortVersionString>2.2.2</sparkle:shortVersionString>
+            <pubDate>Sat, 28 November 2026 00:00:00 +0100</pubDate>
+            <sparkle:version>2.2.3</sparkle:version>
+            <sparkle:shortVersionString>2.2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
             <enclosure 
-                url="https://github.com/visualdiffer/visualdiffer/releases/download/v2.2.2/VisualDiffer-2.2.2.zip"
+                url="https://github.com/visualdiffer/visualdiffer/releases/download/v2.2.3/VisualDiffer-2.2.3.zip"
                 type="application/octet-stream"
-                sparkle:edSignature="++hBondcJ1O1sly/zz4tJdvHR7AwG7wIKcpIaFsDDerQw1CIkCEajNXwn6JgWG5hHZYYz+fTBYWvMWaqbbqMDg==" length="5153478"
+                sparkle:edSignature="h7E42/arviHil8DZqykqdu74oJuiRMWke1JP+6N4es9xwAKRxvU6lPvW74Ay4SpqvlKAmb7podoHZYW4erIGDA==" length="5151092"
 
             />
         </item>
