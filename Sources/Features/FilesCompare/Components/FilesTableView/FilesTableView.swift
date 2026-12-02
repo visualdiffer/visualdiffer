@@ -121,7 +121,9 @@ class FilesTableView: NSTableView, @preconcurrency DisplayPositionable, ViewLink
     override func scrollWheel(with event: NSEvent) {
         super.scrollWheel(with: event)
 
-        if event.deltaX != 0 {
+        // a vertical trackpad swipe carries a small deltaX on most events,
+        // only a mostly horizontal gesture moves the columns
+        if abs(event.deltaX) > abs(event.deltaY) {
             filesTableDelegate?.filesTableView(self, scrollHorizontally: event.deltaX > 0)
         }
     }

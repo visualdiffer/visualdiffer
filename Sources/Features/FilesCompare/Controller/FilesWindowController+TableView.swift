@@ -220,9 +220,14 @@ extension FilesWindowController: NSTableViewDataSource,
             return
         }
         let columnSlider = leftPanelView.columnSlider
+        let oldValue = columnSlider.doubleValue
 
         columnSlider.doubleValue += leftScroll ? -1 : 1
-        sliderMoved(columnSlider)
+
+        // at the slider bounds the value doesn't change, skip reloading both tables
+        if columnSlider.doubleValue != oldValue {
+            sliderMoved(columnSlider)
+        }
     }
 
     func deleteKeyPressed(_: FilesTableView) {
