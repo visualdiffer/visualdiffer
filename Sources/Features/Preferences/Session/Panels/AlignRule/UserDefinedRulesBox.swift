@@ -172,10 +172,12 @@ class UserDefinedRulesBox: PreferencesBox,
 
     @objc
     func updateAlignRule(_: AnyObject) {
-        if !alignRules.isEmpty {
+        let row = rulesTableView.selectedRow
+
+        if alignRules.indices.contains(row) {
             openAlignRuleWindow(
-                alignRules[rulesTableView.selectedRow],
-                index: rulesTableView.selectedRow,
+                alignRules[row],
+                index: row,
                 mode: .update
             )
         }
@@ -194,7 +196,7 @@ class UserDefinedRulesBox: PreferencesBox,
     func duplicateAlignRule(_: AnyObject) {
         let row = rulesTableView.selectedRow
 
-        if row != -1 {
+        if alignRules.indices.contains(row) {
             openAlignRuleWindow(
                 alignRules[row],
                 index: -1,
@@ -232,18 +234,19 @@ class UserDefinedRulesBox: PreferencesBox,
     }
 
     func alignRule(_ returnCode: NSApplication.ModalResponse) {
-        if returnCode == .OK {
-            if let editedRule = alignRuleWindow.editedRule {
-                // on update alignRule is already inside array so it isn't necessary to add it
-                if alignRuleWindow.mode == .insert {
-                    alignRules.append(editedRule)
-                } else {
-                    alignRules[editedIndex] = editedRule
-                }
-                rulesTableView.reloadData()
-                delegate?.preferenceBox(self, setObject: alignRules, forKey: .virtualAlignRules)
-            }
+        guard returnCode == .OK,
+              let editedRule = alignRuleWindow.editedRule else {
+            return
         }
+
+        // on update alignRule is already inside array so it isn't necessary to add it
+        if alignRuleWindow.mode == .insert {
+            alignRules.append(editedRule)
+        } else {
+            alignRules[editedIndex] = editedRule
+        }
+        rulesTableView.reloadData()
+        delegate?.preferenceBox(self, setObject: alignRules, forKey: .virtualAlignRules)
     }
 
     // MARK: - TableView data source methods

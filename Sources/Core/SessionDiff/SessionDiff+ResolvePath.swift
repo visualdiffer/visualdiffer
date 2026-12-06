@@ -6,6 +6,7 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+@MainActor
 extension SessionDiff {
     /**
      * Return the left or right path, if necessary resolve the symlink or choose path if not sandboxed
@@ -15,7 +16,6 @@ extension SessionDiff {
      * @param alwaysResolveSymlinks determine if symlinks must be resolved
      * @return the selected path
      */
-    @MainActor
     func resolvePath(
         for side: Side,
         chooseFileType fileType: ItemType,

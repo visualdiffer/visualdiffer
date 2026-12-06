@@ -8,8 +8,8 @@
 
 import Foundation
 
+@MainActor
 extension FileDropView {
-    @MainActor
     static func create(
         title: String,
         delegate: FileDropImageViewDelegate

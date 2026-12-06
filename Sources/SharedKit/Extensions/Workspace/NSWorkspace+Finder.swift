@@ -8,13 +8,13 @@
 
 let maxFoldersToShowWithoutAlert = 8
 
+@MainActor
 extension NSWorkspace {
     /**
      * @paths array containing absolute file path strings
      * Show the paths on Finder
      */
     @objc
-    @MainActor
     func show(inFinder paths: [String]) {
         if paths.count > maxFoldersToShowWithoutAlert {
             let confirmOpen = NSAlert.showModalConfirm(
@@ -31,7 +31,7 @@ extension NSWorkspace {
 
         if !paths.isEmpty {
             var urls = [URL]()
-            // Get secure urls to avoid the warning
+            // get secure urls to avoid the warning
             // __CFPasteboardIssueSandboxExtensionForPath: error for [/path/to/folder]
 
             var secureURLs = [URL]()
@@ -43,7 +43,7 @@ extension NSWorkspace {
                     secureURLs.append(secureURL)
                 }
             }
-            NSWorkspace.shared.activateFileViewerSelecting(urls)
+            activateFileViewerSelecting(urls)
 
             for url in secureURLs {
                 SecureBookmark.shared.stopAccessing(url: url)
