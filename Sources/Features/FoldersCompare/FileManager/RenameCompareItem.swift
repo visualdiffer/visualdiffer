@@ -88,10 +88,8 @@ class RenameCompareItem {
             return true
         }
 
-        guard let srcURL = srcRoot.toURL() else {
-            throw FolderManagerError.nilPath
-        }
-        guard let destRoot = srcRoot.linkedItem else {
+        guard let srcURL = srcRoot.toURL(),
+              let destRoot = srcRoot.linkedItem else {
             throw FolderManagerError.nilPath
         }
 

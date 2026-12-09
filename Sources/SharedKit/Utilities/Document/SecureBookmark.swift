@@ -40,10 +40,8 @@ class SecureBookmark: @unchecked Sendable {
     }
 
     func secure(fromBookmark path: URL?, startSecured: Bool) -> URL? {
-        guard let path else {
-            return nil
-        }
-        guard let dict = securedPaths,
+        guard let path,
+              let dict = securedPaths,
               let bookmarkPath = findClosestPath(to: path, searchPaths: Array(dict.keys)),
               let data = dict[bookmarkPath] else {
             return nil

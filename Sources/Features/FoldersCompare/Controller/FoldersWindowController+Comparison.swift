@@ -29,15 +29,15 @@ public extension FoldersWindowController {
         }
 
         guard let leftPath = sessionDiff.resolvePath(
-            for: .left,
-            chooseFileType: .folder,
-            alwaysResolveSymlinks: CommonPrefs.shared.alwaysResolveSymlinks
-        ),
-            let rightPath = sessionDiff.resolvePath(
-                for: .right,
-                chooseFileType: .folder,
-                alwaysResolveSymlinks: CommonPrefs.shared.alwaysResolveSymlinks
-            ) else {
+                  for: .left,
+                  chooseFileType: .folder,
+                  alwaysResolveSymlinks: CommonPrefs.shared.alwaysResolveSymlinks
+              ),
+              let rightPath = sessionDiff.resolvePath(
+                  for: .right,
+                  chooseFileType: .folder,
+                  alwaysResolveSymlinks: CommonPrefs.shared.alwaysResolveSymlinks
+              ) else {
             return
         }
 

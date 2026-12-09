@@ -118,10 +118,8 @@ final class LineDetailTextView: NSTextView {
     }
 
     private func applyLineEndingStyle(textColor: NSColor?, backgroundColor: NSColor?) {
-        guard protectedRange.length > 0 else {
-            return
-        }
-        guard let textStorage else {
+        guard protectedRange.length > 0,
+              let textStorage else {
             return
         }
 

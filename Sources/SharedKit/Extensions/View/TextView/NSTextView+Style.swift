@@ -9,11 +9,9 @@
 @objc
 extension NSTextView {
     func setTabStop(_ tabSpaces: Int) {
-        guard let font else {
-            return
-        }
-        guard let paragraphStyle = defaultParagraphStyle?.mutableCopy() as? NSMutableParagraphStyle
-            ?? NSParagraphStyle.default.mutableCopy() as? NSMutableParagraphStyle else {
+        guard let font,
+              let paragraphStyle = defaultParagraphStyle?.mutableCopy() as? NSMutableParagraphStyle
+              ?? NSParagraphStyle.default.mutableCopy() as? NSMutableParagraphStyle else {
             return
         }
 

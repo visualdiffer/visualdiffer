@@ -75,13 +75,13 @@ extension OpenEditor {
 
     private func fullScriptURL(_ application: URL) -> URL? {
         guard let scriptsURL = try? FileManager.default.url(
-            for: .applicationScriptsDirectory,
-            in: .userDomainMask,
-            appropriateFor: nil,
-            create: false
-        ),
-            let bundle = Bundle(url: application),
-            let bundleIdentifier = bundle.bundleIdentifier else {
+                  for: .applicationScriptsDirectory,
+                  in: .userDomainMask,
+                  appropriateFor: nil,
+                  create: false
+              ),
+              let bundle = Bundle(url: application),
+              let bundleIdentifier = bundle.bundleIdentifier else {
             return nil
         }
 

@@ -189,10 +189,8 @@ extension FoldersWindowController: NSOutlineViewDelegate,
     }
 
     func sortBySessionColumn() {
-        guard let leftVisibleItems else {
-            return
-        }
-        guard let vi = sessionDiff.currentSortSide == .left ? leftVisibleItems : leftVisibleItems.linkedItem else {
+        guard let leftVisibleItems,
+              let vi = sessionDiff.currentSortSide == .left ? leftVisibleItems : leftVisibleItems.linkedItem else {
             return
         }
 

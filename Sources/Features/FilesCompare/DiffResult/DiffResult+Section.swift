@@ -107,10 +107,8 @@ extension DiffResult {
     }
 
     func findAdjacentSections(from index: Int) -> IndexSet? {
-        guard index >= 0 else {
-            return nil
-        }
-        guard let firstSection = findSection(with: index) else {
+        guard index >= 0,
+              let firstSection = findSection(with: index) else {
             return nil
         }
 

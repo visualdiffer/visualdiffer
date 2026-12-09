@@ -21,16 +21,14 @@ struct ExternalFileOperationContext {
     ) -> ExternalFileOperationContext? {
         guard let vi = view.dataSource?.outlineView?(view, child: 0, ofItem: nil) as? VisibleItem,
               let root = vi.item.parent,
-              let srcBaseDir = root.toURL() else {
-            return nil
-        }
-        guard let destBaseDir = srcBaseDir.promptURL(
-            at: srcBaseDir,
-            title: NSLocalizedString("Select destination folder", comment: ""),
-            chooseDirectories: true,
-            chooseFiles: false,
-            canCreateDirectories: true
-        ) else {
+              let srcBaseDir = root.toURL(),
+              let destBaseDir = srcBaseDir.promptURL(
+                  at: srcBaseDir,
+                  title: NSLocalizedString("Select destination folder", comment: ""),
+                  chooseDirectories: true,
+                  chooseFiles: false,
+                  canCreateDirectories: true
+              ) else {
             return nil
         }
 
@@ -67,10 +65,8 @@ struct ExternalFileOperationContext {
         let normalizedDestinationPath = destinationPath.standardizingPath
 
         for item in selectedItems {
-            guard let itemPath = item.path else {
-                continue
-            }
-            guard let itemURL = item.toURL() else {
+            guard let itemPath = item.path,
+                  let itemURL = item.toURL() else {
                 continue
             }
 

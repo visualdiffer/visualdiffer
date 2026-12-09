@@ -203,25 +203,25 @@ extension FoldersWindowController {
         // try next first, then fall back to previous
         let parentPath = item.parent?.path
         if let found = findNearest(
-            view: view,
-            item: vi,
-            parentPath: parentPath,
-            direction: .next,
-            limitToCurrentFolder: limitToCurrentFolder
-        ),
-            let nextVI = view.item(atRow: found.row) as? VisibleItem {
+               view: view,
+               item: vi,
+               parentPath: parentPath,
+               direction: .next,
+               limitToCurrentFolder: limitToCurrentFolder
+           ),
+           let nextVI = view.item(atRow: found.row) as? VisibleItem {
             view.select(visibleItems: [nextVI], scrollToFirst: true, center: true, selectLinked: true)
             return
         }
 
         if let found = findNearest(
-            view: view,
-            item: vi,
-            parentPath: parentPath,
-            direction: .previous,
-            limitToCurrentFolder: limitToCurrentFolder
-        ),
-            let prevVI = view.item(atRow: found.row) as? VisibleItem {
+               view: view,
+               item: vi,
+               parentPath: parentPath,
+               direction: .previous,
+               limitToCurrentFolder: limitToCurrentFolder
+           ),
+           let prevVI = view.item(atRow: found.row) as? VisibleItem {
             view.select(visibleItems: [prevVI], scrollToFirst: true, center: true, selectLinked: true)
         }
     }

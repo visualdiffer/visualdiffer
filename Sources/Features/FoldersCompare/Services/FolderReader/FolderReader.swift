@@ -100,10 +100,8 @@ public class FolderReader: @unchecked Sendable {
             rightItem = rightRoot
         }
 
-        guard let leftItem else {
-            return
-        }
-        guard let rightItem else {
+        guard let leftItem,
+              let rightItem else {
             return
         }
 

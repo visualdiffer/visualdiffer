@@ -101,13 +101,9 @@ class TouchCompareItem {
         if !operationManager.includesFiltered, isFiltered {
             return true
         }
-        guard let linkedItem = srcRoot.linkedItem else {
-            return true
-        }
-        guard let dateDict = buildTouchDateAttributes(attrs: attrs, item: linkedItem) else {
-            return true
-        }
-        guard let srcRootPath = srcRoot.path else {
+        guard let linkedItem = srcRoot.linkedItem,
+              let dateDict = buildTouchDateAttributes(attrs: attrs, item: linkedItem),
+              let srcRootPath = srcRoot.path else {
             return true
         }
 
