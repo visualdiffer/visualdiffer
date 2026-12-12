@@ -196,7 +196,7 @@ class WindowOSD: NSWindow, NSAnimationDelegate {
             return
         }
 
-        let height = (text as NSString).size(withAttributes: [.font: font]).height
+        let height = text.size(withAttributes: [.font: font]).height
 
         let windowFrame = frame
         textField.frame = NSRect(x: 0, y: Self.textOffsetY, width: windowFrame.size.width, height: height)

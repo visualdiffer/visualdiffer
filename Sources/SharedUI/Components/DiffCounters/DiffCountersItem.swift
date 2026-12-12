@@ -7,11 +7,11 @@
 //
 
 class DiffCountersItem {
-    var text: NSString
+    var text: String
     var color: NSColor
 
     init(withText text: String, color: NSColor) {
-        self.text = text as NSString
+        self.text = text
         self.color = color
     }
 }

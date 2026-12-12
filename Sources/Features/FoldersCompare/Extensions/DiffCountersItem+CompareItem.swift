@@ -102,7 +102,7 @@ extension DiffCountersItem {
                 NSLocalizedString("%@ for '%@'", comment: ""),
                 item.text,
                 fileName ?? "<<Unknown>>"
-            ) as NSString
+            )
         }
 
         return items

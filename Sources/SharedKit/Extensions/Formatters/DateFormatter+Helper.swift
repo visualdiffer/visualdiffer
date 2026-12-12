@@ -34,7 +34,7 @@ extension DateFormatter {
             dateComponents.day = dayOfWeek
             if let date = gregorian.date(from: dateComponents) {
                 let str = string(from: date)
-                let length = (str as NSString).size(withAttributes: attrs).width
+                let length = str.size(withAttributes: attrs).width
                 if length > result {
                     result = length
                     longestWeekDay = dayOfWeek
@@ -49,7 +49,7 @@ extension DateFormatter {
             dateComponents.month = month
             if let date = gregorian.date(from: dateComponents) {
                 let str = string(from: date)
-                let length = (str as NSString).size(withAttributes: attrs).width
+                let length = str.size(withAttributes: attrs).width
                 result = max(result, length)
             }
         }

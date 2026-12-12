@@ -583,8 +583,8 @@ public class MoveCompareItem: NSObject {
             throw FolderManagerError.nilPath
         }
 
-        let fsSrcPath = (srcPath as NSString).fileSystemRepresentation
-        let fsDestPath = (destFullPath.osPath as NSString).fileSystemRepresentation
+        let fsSrcPath = fm.fileSystemRepresentation(withPath: srcPath)
+        let fsDestPath = fm.fileSystemRepresentation(withPath: destFullPath.osPath)
 
         copyfile(fsSrcPath, fsDestPath, nil, copyfile_flags_t(COPYFILE_METADATA))
 

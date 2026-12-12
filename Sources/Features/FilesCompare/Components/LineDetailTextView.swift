@@ -25,14 +25,14 @@ final class LineDetailTextView: NSTextView {
     }
 
     private var selectableLength: Int {
-        let stringLength = (string as NSString).length
+        let stringLength = string.utf16.count
         let clampedSuffixLength = max(0, min(protectedSuffixLength, stringLength))
 
         return max(0, stringLength - clampedSuffixLength)
     }
 
     private var protectedRange: NSRange {
-        let stringLength = (string as NSString).length
+        let stringLength = string.utf16.count
         let clampedSuffixLength = max(0, min(protectedSuffixLength, stringLength))
 
         return NSRange(location: selectableLength, length: clampedSuffixLength)
@@ -77,11 +77,12 @@ final class LineDetailTextView: NSTextView {
     override func copy(_: Any?) {
         let range = clamp(selectedRange())
 
-        guard range.length > 0 else {
+        guard range.length > 0,
+              let textStorage else {
             return
         }
 
-        let selectedString = (string as NSString).substring(with: range)
+        let selectedString = textStorage.attributedSubstring(from: range).string
         let pasteboard = NSPasteboard.general
 
         pasteboard.clearContents()
@@ -104,8 +105,8 @@ final class LineDetailTextView: NSTextView {
         let content = text + lineEnding
 
         string = content
-        // use the NSString length because NSTextView selection ranges are NSRange-based
-        protectedSuffixLength = (lineEnding as NSString).length
+        // use the utf16 count because NSTextView selection ranges are NSRange-based
+        protectedSuffixLength = lineEnding.utf16.count
 
         if let textColor, let backgroundColor {
             setTextColor(textColor, backgroundColor: backgroundColor)

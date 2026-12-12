@@ -57,7 +57,7 @@ extension FilesWindowController: RowHeightDataSource {
         var attributes = [NSAttributedString.Key: Any]()
         attributes[.font] = currentFont
 
-        let str = String(format: "%lld", max(maxLineCount, 100)) as NSString
+        let str = String(format: "%lld", max(maxLineCount, 100))
 
         return str.size(withAttributes: attributes).width
     }

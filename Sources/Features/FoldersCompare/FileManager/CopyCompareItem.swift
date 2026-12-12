@@ -479,11 +479,12 @@ class CopyCompareItem {
             )
             return
         }
-        guard let fsSrcPath = (srcRoot.path as? NSString)?.fileSystemRepresentation else {
+        guard let srcPath = srcRoot.path else {
             throw FolderManagerError.nilPath
         }
 
-        let fsDestPath = (destFullPath.osPath as NSString).fileSystemRepresentation
+        let fsSrcPath = fm.fileSystemRepresentation(withPath: srcPath)
+        let fsDestPath = fm.fileSystemRepresentation(withPath: destFullPath.osPath)
 
         copyfile(fsSrcPath, fsDestPath, nil, copyfile_flags_t(COPYFILE_METADATA))
 

@@ -15,7 +15,7 @@ extension NSTextView {
             return
         }
 
-        let charWidth = (" " as NSString).size(withAttributes: [.font: font]).width
+        let charWidth = " ".size(withAttributes: [.font: font]).width
 
         paragraphStyle.defaultTabInterval = charWidth * Double(tabSpaces)
         paragraphStyle.tabStops = []
