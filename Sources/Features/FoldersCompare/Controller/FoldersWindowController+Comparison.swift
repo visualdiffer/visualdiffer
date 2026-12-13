@@ -183,6 +183,9 @@ public extension FoldersWindowController {
         PowerAssertion.shared.setDisableSystemSleep(true, with: NSLocalizedString("Reading and comparing folders", comment: ""))
         running = true
 
+        // the find controls stay enabled while the tree is rebuilt
+        scopeBar.findView.clearMatches()
+
         setComparisonRunning(true)
         progressView.updateMessage(sessionDiff.leftPath ?? "")
     }
@@ -256,6 +259,9 @@ public extension FoldersWindowController {
         updateBottomBar(leftView)
         updateBottomBar(rightView)
         updateStatusBar()
+
+        // the reload replaced the items the find matches point to
+        scopeBar.findView.refreshMatches()
 
         setComparisonRunning(false)
 

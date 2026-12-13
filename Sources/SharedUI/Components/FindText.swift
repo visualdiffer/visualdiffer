@@ -370,4 +370,26 @@ class FindText: NSView, NSSearchFieldDelegate, NSMenuItemValidation {
 
         return item
     }
+
+    func clearMatches() {
+        delegate?.clearMatches(in: self)
+        lastIndexFound = -1
+
+        if !searchField.stringValue.isEmpty {
+            updateCount()
+        }
+    }
+
+    func refreshMatches() {
+        clearMatches()
+
+        let pattern = searchField.stringValue
+        guard let delegate,
+              !pattern.isEmpty else {
+            return
+        }
+
+        _ = delegate.find(findText: self, searchPattern: pattern)
+        updateCount()
+    }
 }
