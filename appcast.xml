@@ -5,28 +5,28 @@
         <description>VisualDiffer</description>
         <language>en</language>
         <item>
-            <title>Version 2.2.3</title>
+            <title>Version 2.2.4</title>
             <description>
                 <![CDATA[
-                <h1 id="v223">v2.2.3</h1>
+                <h1 id="v224">v2.2.4</h1>
 
 <h3 id="bug-fixes">🐛 Bug Fixes</h3>
 
 <ul>
-  <li>Pre-select the exact file that needs to be granted access, thanks to <a href="https://github.com/0xced">0xced</a> (<a href="https://github.com/visualdiffer/visualdiffer/commit/ab3fe3957af71e6b98ff452fab3aea524a952625">ab3fe39</a>)</li>
-  <li>General: avoid leaking session preferences windows (<a href="https://github.com/visualdiffer/visualdiffer/commit/c8c8d8cf57b35db2cd5dc8b8e2df23d6f3ea8b36">c8c8d8c</a>)</li>
+  <li>clear stale find matches when the comparison reloads (<a href="https://github.com/visualdiffer/visualdiffer/commit/e3664b1230298c4c840b22a8ebdcd5c49f62a75e">e3664b1</a>)</li>
+  <li>File Compare: ignore vertical trackpad swipes when scrolling columns (<a href="https://github.com/visualdiffer/visualdiffer/commit/b5df05ba0320386a4a1e0f24c77bc7ec1b6d9db8">b5df05b</a>)</li>
 </ul>
 
                 ]]>
             </description>
-            <pubDate>Sat, 28 November 2026 00:00:00 +0100</pubDate>
-            <sparkle:version>2.2.3</sparkle:version>
-            <sparkle:shortVersionString>2.2.3</sparkle:shortVersionString>
+            <pubDate>Wed, 16 December 2026 00:00:00 +0100</pubDate>
+            <sparkle:version>2.2.4</sparkle:version>
+            <sparkle:shortVersionString>2.2.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
             <enclosure 
-                url="https://github.com/visualdiffer/visualdiffer/releases/download/v2.2.3/VisualDiffer-2.2.3.zip"
+                url="https://github.com/visualdiffer/visualdiffer/releases/download/v2.2.4/VisualDiffer-2.2.4.zip"
                 type="application/octet-stream"
-                sparkle:edSignature="h7E42/arviHil8DZqykqdu74oJuiRMWke1JP+6N4es9xwAKRxvU6lPvW74Ay4SpqvlKAmb7podoHZYW4erIGDA==" length="5151092"
+                sparkle:edSignature="q1aYw/kU24iRZb4CuZ43uU3UIiGl7RKZx6A+t4dEv4VSYV87HJLMBYB5a//bLERaFqwABvG7zToTr+ffkTD2Ag==" length="5149482"
 
             />
         </item>
