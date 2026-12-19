@@ -235,8 +235,10 @@ class ProgressIndicatorController: NSWindowController {
         }
     }
 
-    private func closeSheet(_ sender: AnyObject) {
-        window?.orderOut(sender)
+    private func closeSheet(_: AnyObject) {
+        if let window {
+            window.sheetParent?.endSheet(window)
+        }
     }
 
     func startRun() {
