@@ -435,7 +435,8 @@ public class MoveCompareItem: NSObject {
                 destCount: &destCount
             )
         } catch {
-            delegate.fileManager(operationManager, addError: error, forItem: srcRoot)
+            delegate.fileManager(operationManager, updateForItem: srcRoot)
+            throw error
         }
         delegate.fileManager(operationManager, updateForItem: srcRoot)
     }

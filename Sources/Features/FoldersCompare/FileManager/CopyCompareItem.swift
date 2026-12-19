@@ -316,6 +316,9 @@ class CopyCompareItem {
             )
         } catch {
             delegate.fileManager(operationManager, addError: error, forItem: srcRoot)
+            delegate.fileManager(operationManager, updateForItem: srcRoot)
+            skipFile = true
+            return
         }
 
         #if DEBUG && __VD_SLOW_OP__
