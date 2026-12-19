@@ -12,10 +12,9 @@ struct FileFlags: FlagSet {
     static let isFile = FileFlags(rawValue: 1 << 0)
     static let isFolder = FileFlags(rawValue: 1 << 1)
     static let isSymbolicLink = FileFlags(rawValue: 1 << 2)
-    static let isPackage = FileFlags(rawValue: 1 << 3)
-    static let isResourceFork = FileFlags(rawValue: 1 << 4)
-    static let isLocked = FileFlags(rawValue: 1 << 5)
-    static let isValidFile = FileFlags(rawValue: 1 << 6)
+    static let isResourceFork = FileFlags(rawValue: 1 << 3)
+    static let isLocked = FileFlags(rawValue: 1 << 4)
+    static let isValidFile = FileFlags(rawValue: 1 << 5)
 }
 
 struct ResolvedFileAttributes {
@@ -38,7 +37,6 @@ extension FileManager {
         // so we refer to destFileAttrs instead of the original input
         var destFileAttrs = attrs
         var isFolder = false
-        var isPackage = false
         var isResourceFork = false
         let isLocked = (attrs[.immutable] as? NSNumber)?.boolValue ?? false
         let isSymbolicLink = fileType == .typeSymbolicLink
@@ -62,11 +60,7 @@ extension FileManager {
             // this is necessary because the returned value can be > 0 also for directories
             // but we don't care about its real internal size
             realSize = 0
-
-            isPackage = NSWorkspace.shared.isFilePackage(atPath: path)
-            isResourceFork = false
         } else {
-            isResourceFork = false
             realSize = (destFileAttrs[.size] as? NSNumber)?.int64Value ?? 0
 
             if options.contains(.resourceFork),
@@ -74,15 +68,12 @@ extension FileManager {
                 realSize = Int64(size)
                 isResourceFork = true
             }
-
-            isPackage = false
         }
 
         var flags = FileFlags()
         flags[.isFile] = !isFolder
         flags[.isFolder] = isFolder
         flags[.isSymbolicLink] = isSymbolicLink
-        flags[.isPackage] = isPackage
         flags[.isResourceFork] = isResourceFork
         flags[.isLocked] = isLocked
         flags[.isValidFile] = true

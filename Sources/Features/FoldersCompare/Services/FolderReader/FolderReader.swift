@@ -190,9 +190,10 @@ public class FolderReader: @unchecked Sendable {
         recursive: Bool
     ) -> CompareItem? {
         if let parent {
-            if parent.path == nil {
+            guard let parentStringPath = parent.path else {
                 return parent
             }
+
             if !filterConfig.traverseFilteredFolders, parent.isFiltered {
                 return nil
             }
@@ -201,7 +202,8 @@ public class FolderReader: @unchecked Sendable {
                 return parent
             }
 
-            if filterConfig.skipPackages, parent.isPackage {
+            if filterConfig.skipPackages,
+               NSWorkspace.shared.isFilePackage(atPath: parentStringPath) {
                 return parent
             }
         }

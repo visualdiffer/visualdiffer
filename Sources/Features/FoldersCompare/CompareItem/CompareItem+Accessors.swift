@@ -25,10 +25,6 @@ extension CompareItem {
         fileFlags[.isFolder]
     }
 
-    var isPackage: Bool {
-        fileFlags[.isPackage]
-    }
-
     var isOrphanFile: Bool {
         isValidFile && isFile && orphanFiles > 0
     }
