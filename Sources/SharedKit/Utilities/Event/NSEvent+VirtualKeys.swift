@@ -6,6 +6,8 @@
 //  Copyright (c) 2014 visualdiffer.com
 //
 
+import AppKit
+
 // swiftformat:disable wrapPropertyBodies
 // swiftlint:disable identifier_name
 enum KeyCode: UInt16 {

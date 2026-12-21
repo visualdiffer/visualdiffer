@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import Foundation
+
 class DescriptionOutlineNode: NSObject {
     let text: String
     let isContainer: Bool

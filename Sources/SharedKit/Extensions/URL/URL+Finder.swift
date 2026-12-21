@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 extension URL {
     func labelNumber() -> Int? {
         guard let resources = try? resourceValues(forKeys: [.labelNumberKey]) else {

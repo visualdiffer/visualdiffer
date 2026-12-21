@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import Foundation
+
 extension String {
     // periphery:ignore
     func countOccurrences(

@@ -6,7 +6,7 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
-import Foundation
+import AppKit
 
 extension NSPredicateEditor {
     /**

@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 enum OpenEditorError: Error {
     case applicationNotFound(URL)
     case missingExecutePermission(URL)
