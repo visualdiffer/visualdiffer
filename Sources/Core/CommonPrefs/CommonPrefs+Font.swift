@@ -56,7 +56,7 @@ extension CommonPrefs {
     var fileTextFont: NSFont {
         get {
             guard let font = font(forKey: .fileTextFont) else {
-                return defaultFolderListingFont()
+                return defaultFileTextFont()
             }
 
             return font
