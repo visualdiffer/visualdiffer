@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FilePanelView {
     func readFile(_ path: URL) throws -> String {
         fileInfoBar.encoding = CommonPrefs.shared.defaultEncoding

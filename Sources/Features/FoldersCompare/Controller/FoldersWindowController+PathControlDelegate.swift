@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 let pathControlMenu = 0x1000
 
 extension FoldersWindowController: PathControlDelegate {

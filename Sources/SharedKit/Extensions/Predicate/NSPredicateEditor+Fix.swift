@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import Foundation
+
 extension NSPredicateEditor {
     /**
      * Resize editor input text

@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 // height given to the preview pane until the user resizes it
 private let previewPaneDefaultHeight: CGFloat = 200.0
 

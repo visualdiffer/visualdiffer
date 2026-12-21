@@ -6,6 +6,8 @@
 //  Copyright (c) 2014 visualdiffer.com
 //
 
+import AppKit
+
 protocol TableViewCommonDelegate: AnyObject {
     @MainActor
     func tableViewCommonKeyDown(_ tableView: NSTableView, event: NSEvent) -> Bool

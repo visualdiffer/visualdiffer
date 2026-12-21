@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 struct OpenEditorAttribute {
     var path: URL
     var lineNumber: Int

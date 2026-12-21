@@ -6,6 +6,8 @@
 //  Copyright (c) 2015 visualdiffer.com
 //
 
+import AppKit
+
 class TrustedPathsPreferencesPanel: NSView, NSTableViewDataSource, NSTableViewDelegate,
     TableViewCommonDelegate, PreferencesPanelDataSource {
     private lazy var title: NSTextField = {

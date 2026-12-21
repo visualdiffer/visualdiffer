@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 /**
  * This bridge is used to call on main thread all FolderReaderDelegate methods
  */

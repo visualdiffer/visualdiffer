@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FoldersOutlineView {
     func addColumns() {
         var column = NSTableColumn(identifier: .Folders.cellName)

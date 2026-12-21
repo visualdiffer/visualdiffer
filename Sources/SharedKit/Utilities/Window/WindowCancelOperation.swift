@@ -6,6 +6,8 @@
 //  Copyright (c) 2014 visualdiffer.com
 //
 
+import AppKit
+
 class WindowCancelOperation: NSWindow {
     private static let maxContentSize = NSSize(width: 1100, height: 600)
     private static let minWindowSize = NSSize(width: 480, height: 400)

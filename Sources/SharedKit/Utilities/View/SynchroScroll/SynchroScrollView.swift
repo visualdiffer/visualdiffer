@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import AppKit
+
 @MainActor
 class SynchroScrollView: NSScrollView {
     private var synchronizedScrollView: NSScrollView? // not retained

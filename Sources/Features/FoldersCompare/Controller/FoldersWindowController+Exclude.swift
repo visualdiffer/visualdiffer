@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 extension FoldersWindowController {
     @objc
     func excludeByName(_: AnyObject?) {

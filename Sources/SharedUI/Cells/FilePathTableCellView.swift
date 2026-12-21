@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class FilePathTableCellView: NSTableCellView {
     convenience init(identifier: NSUserInterfaceItemIdentifier) {
         self.init(frame: .zero)

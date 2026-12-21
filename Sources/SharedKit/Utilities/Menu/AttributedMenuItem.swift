@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 struct AttributedMenuItem {
     var text: String
     var attributes: [NSAttributedString.Key: Any]

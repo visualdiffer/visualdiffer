@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class ConfirmationsPreferencesPanel: NSView, PreferencesPanelDataSource {
     override init(frame frameRect: NSRect) {
         super.init(frame: frameRect)

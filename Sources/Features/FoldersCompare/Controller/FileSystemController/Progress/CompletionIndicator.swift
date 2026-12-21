@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class CompletionIndicator: NSStackView {
     lazy var progress: NSProgressIndicator = .bar()
     lazy var text: NSTextField = createCompletedText()

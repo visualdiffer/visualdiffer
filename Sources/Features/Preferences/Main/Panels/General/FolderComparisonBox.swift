@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class FolderComparisonBox: PreferencesBox {
     private lazy var comparisonPopup: NSPopUpButton = createComparisonPopup()
 

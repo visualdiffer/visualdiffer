@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class DatePickersStackView: NSStackView, NSDatePickerCellDelegate {
     enum PickerType {
         case date

@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class AppearanceBox: PreferencesBox {
     private lazy var appearancePopup: NSPopUpButton = createAppearancePopup()
 

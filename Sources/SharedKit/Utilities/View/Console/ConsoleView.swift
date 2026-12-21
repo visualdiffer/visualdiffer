@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import AppKit
+
 @MainActor
 protocol ConsoleViewDelegate: AnyObject {
     func hide(console: ConsoleView)

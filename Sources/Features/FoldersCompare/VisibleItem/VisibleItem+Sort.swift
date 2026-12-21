@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import Foundation
+
 func compare<T: Comparable>(_ lhs: T, _ rhs: T) -> ComparisonResult {
     lhs == rhs ? .orderedSame : lhs < rhs ? .orderedAscending : .orderedDescending
 }

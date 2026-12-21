@@ -6,6 +6,8 @@
 //  Copyright (c) 2021 visualdiffer.com
 //
 
+import Foundation
+
 @MainActor
 extension FolderSelectionInfo {
     var comparableType: SelectionType? {

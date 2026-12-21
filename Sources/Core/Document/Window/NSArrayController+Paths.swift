@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension NSArrayController {
     convenience init(forUserDefault userDefault: String) {
         self.init()

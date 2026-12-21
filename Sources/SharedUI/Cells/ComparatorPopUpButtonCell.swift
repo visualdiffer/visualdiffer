@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import AppKit
+
 class ComparatorPopUpButtonCell: NSPopUpButtonCell {
     private var previousSelected: NSMenuItem?
 

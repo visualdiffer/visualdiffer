@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import AppKit
+
 class AlignPopupButtonCell: NSPopUpButtonCell {
     override init(textCell stringValue: String, pullsDown pullDown: Bool) {
         super.init(textCell: stringValue, pullsDown: pullDown)

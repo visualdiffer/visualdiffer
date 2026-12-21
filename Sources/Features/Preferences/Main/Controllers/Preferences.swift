@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 class Preferences: BasePreferences {
     private var loadedTabs = Set<NSToolbarItem.Identifier>()
 

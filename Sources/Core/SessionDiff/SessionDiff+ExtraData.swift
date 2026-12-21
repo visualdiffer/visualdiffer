@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 struct ExtraData {
     private enum Keys {
         static let diffResultOptions = "diffResultOptions"

@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import AppKit
+
 @objc
 class PreferredEditorPopupCell: NSPopUpButtonCell {
     override init(textCell stringValue: String, pullsDown pullDown: Bool) {

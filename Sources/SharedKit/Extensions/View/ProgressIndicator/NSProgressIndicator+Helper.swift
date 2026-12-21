@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension NSProgressIndicator {
     static func bar() -> NSProgressIndicator {
         let view = NSProgressIndicator()

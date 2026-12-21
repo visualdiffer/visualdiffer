@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import AppKit
+
 class HistoryEntityTableCellView: NSTableCellView {
     var pattern: String? {
         didSet {

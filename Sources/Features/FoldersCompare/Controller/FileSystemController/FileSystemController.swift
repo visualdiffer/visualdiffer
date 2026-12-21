@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import AppKit
+
 public protocol FileSystemControllerDelegate: AnyObject {
     func fileSystem(
         _ fileSystem: FileSystemController<some FileOperationExecutor>,

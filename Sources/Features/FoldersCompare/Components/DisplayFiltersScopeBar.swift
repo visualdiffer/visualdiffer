@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 enum DisplayFiltersScopeBarAttributeKey: String {
     case filterFlagsDisplayFilters = "filterFlags"
 }

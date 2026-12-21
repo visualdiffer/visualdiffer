@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import Foundation
+
 extension DiffResult.Options: CustomStringConvertible {
     var description: String {
         if isEmpty {

@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class TextPreferencesPanel: NSView, PreferencesPanelDataSource {
     private var visualizationBox = VisualizationBox(
         title: NSLocalizedString("Visualization", comment: "")

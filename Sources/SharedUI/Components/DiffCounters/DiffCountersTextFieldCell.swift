@@ -6,6 +6,8 @@
 //  Copyright (c) 2015 visualdiffer.com
 //
 
+import AppKit
+
 let kDotWidth: CGFloat = 10.0
 let kDotPaddingEnd: CGFloat = 4.0
 let kTextPaddingEnd: CGFloat = 4.0

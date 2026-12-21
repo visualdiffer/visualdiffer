@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class SyncFileOperationExecutor: FileOperationExecutor, @unchecked Sendable {
     typealias TPayload = Payload
 

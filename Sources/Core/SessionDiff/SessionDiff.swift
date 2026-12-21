@@ -6,6 +6,9 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+import CoreData
+
 @objc(SessionDiff)
 public class SessionDiff: NSManagedObject {
     // leftPath and rightPath are computed properties because they use custom validation

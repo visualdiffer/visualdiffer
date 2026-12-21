@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 public extension URL {
     /**
      * Directory url contains "/" at the end and this cause many problems (eg symlinks)

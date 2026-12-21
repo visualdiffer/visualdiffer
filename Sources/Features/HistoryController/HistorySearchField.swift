@@ -6,7 +6,7 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
-import Foundation
+import AppKit
 
 class HistorySearchField: NSSearchField, NSSearchFieldDelegate {
     var historyController: HistoryController?

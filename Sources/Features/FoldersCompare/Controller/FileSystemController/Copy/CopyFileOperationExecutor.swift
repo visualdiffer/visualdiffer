@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class CopyFileOperationExecutor: FileOperationExecutor, @unchecked Sendable {
     var title = NSLocalizedString("Copy", comment: "")
     var summary: String

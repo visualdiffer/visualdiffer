@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 // swiftlint:disable function_parameter_count
 class TouchCompareItem {
     let operationManager: FileOperationManager

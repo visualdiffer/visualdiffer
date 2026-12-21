@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 @objc
 extension NSTextField {
     static func labelWithTitle(_ title: String) -> NSTextField {

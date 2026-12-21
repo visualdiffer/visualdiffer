@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import Foundation
+
 extension Array {
     mutating func move(from indexes: IndexSet, to toIndex: Int) -> IndexSet {
         var toIndexBlock = toIndex

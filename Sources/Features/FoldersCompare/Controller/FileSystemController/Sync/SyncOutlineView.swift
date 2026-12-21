@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class SyncOutlineView: NSOutlineView, NSOutlineViewDataSource, NSOutlineViewDelegate {
     var items: SyncItemsInfo
 

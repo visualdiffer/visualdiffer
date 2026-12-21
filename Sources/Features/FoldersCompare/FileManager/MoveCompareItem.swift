@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 // swiftlint:disable function_parameter_count file_length
 public class MoveCompareItem: NSObject {
     let operationManager: FileOperationManager

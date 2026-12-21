@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class FilePanelView: TablePanelView<FilesTableView, FileInfoBar> {
     lazy var columnSlider: NSSlider = createSlider()
     var fileInfoBar: FileInfoBar

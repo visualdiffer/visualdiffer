@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class LineNumberTableRowView: NSTableRowView {
     override func drawSelection(in dirtyRect: NSRect) {
         guard let selectionColor = CommonPrefs.shared.fileColor(.selectedRow)?.background else {

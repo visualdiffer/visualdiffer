@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 /// describes the context needed to edit selected diff lines
 struct LineEditOperation {
     /// the diff result with all lines visible

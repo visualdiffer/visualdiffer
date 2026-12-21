@@ -6,6 +6,7 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
 import os.log
 
 public struct AlignConfig {

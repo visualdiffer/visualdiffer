@@ -6,6 +6,8 @@
 //  Copyright (c) 2021 visualdiffer.com
 //
 
+import AppKit
+
 extension FoldersOutlineView {
     func enumerateSelectedValidFiles(block: (_ fs: CompareItem, _ stop: inout Bool) -> Void) {
         enumerateSelectedFiles(true, block: block)

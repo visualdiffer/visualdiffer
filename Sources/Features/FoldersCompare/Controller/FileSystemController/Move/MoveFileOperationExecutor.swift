@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class MoveFileOperationExecutor: FileOperationExecutor, @unchecked Sendable {
     var title = NSLocalizedString("Move", comment: "")
     var summary: String

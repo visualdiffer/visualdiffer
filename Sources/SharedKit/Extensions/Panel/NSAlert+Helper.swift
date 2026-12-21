@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import AppKit
+
 @objc
 extension NSAlert {
     static func showModalConfirm(

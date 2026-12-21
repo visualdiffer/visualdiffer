@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 public extension URL {
     func copyTags(to toURL: inout URL) throws {
         let resources = try resourceValues(forKeys: [.tagNamesKey])

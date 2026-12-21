@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class SessionPreferencesFiltersBox: PreferencesBox, NSMenuItemValidation {
     private lazy var actionMenu: NSPopUpButton = {
         let view = NSPopUpButton(frame: .zero, pullsDown: true)

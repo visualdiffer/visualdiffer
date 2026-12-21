@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 extension CompareItem {
     func compareInfo(
         leftOrphanFiles: inout [CompareItem],

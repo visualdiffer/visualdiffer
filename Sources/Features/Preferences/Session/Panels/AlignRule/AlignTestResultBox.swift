@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class AlignTestResultBox: NSBox, NSTextFieldDelegate {
     private let fileNameTitle: NSTextField
     private let fileName: NSTextField

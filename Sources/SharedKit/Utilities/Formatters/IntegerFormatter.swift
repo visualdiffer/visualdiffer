@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import Foundation
+
 class IntegerFormatter: NumberFormatter, @unchecked Sendable {
     override open func isPartialStringValid(
         _ partialString: String,

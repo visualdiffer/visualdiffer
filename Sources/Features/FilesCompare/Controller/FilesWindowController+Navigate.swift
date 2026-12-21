@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FilesWindowController {
     private static let moveToFileOSDIconSize = NSSize(width: 60, height: 60)
 

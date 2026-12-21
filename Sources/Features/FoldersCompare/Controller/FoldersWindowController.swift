@@ -6,6 +6,7 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import AppKit
 import Quartz
 import UserNotifications
 import os.log

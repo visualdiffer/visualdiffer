@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 class ReplaceInfoView: NSStackView {
     let label: NSTextField
     let text: NSTextField

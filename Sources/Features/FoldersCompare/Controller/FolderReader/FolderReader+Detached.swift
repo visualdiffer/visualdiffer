@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 extension FolderReader {
     /**
      * Identical to .start() but runs in separated detached thread

@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import Foundation
+
 enum FindMode: Int, CaseIterable {
     case containingText = 1
     case matchingWord

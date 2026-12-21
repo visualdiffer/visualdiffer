@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 extension NSOpenPanel {
     @objc
     func openApplication(title: String) -> NSOpenPanel {

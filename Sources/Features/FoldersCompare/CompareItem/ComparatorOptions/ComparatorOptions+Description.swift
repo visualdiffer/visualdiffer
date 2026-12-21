@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 extension ComparatorOptions: CustomStringConvertible, CustomDebugStringConvertible {
     public var description: String {
         switch self {

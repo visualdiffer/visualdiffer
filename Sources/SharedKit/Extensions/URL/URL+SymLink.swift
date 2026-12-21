@@ -6,6 +6,7 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import Foundation
 import os.log
 
 extension URL {

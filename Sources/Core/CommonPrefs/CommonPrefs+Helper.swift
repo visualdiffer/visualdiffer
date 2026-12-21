@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 extension CommonPrefs {
     // periphery:ignore
     func number(forKey: CommonPrefs.Name, _ defaultValue: Bool) -> NSNumber {

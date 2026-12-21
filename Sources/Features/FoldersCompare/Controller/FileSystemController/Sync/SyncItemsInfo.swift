@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import Foundation
+
 class SyncItemsInfo: NSObject {
     var totalSize: Int64 = 0
     var nodes: DescriptionOutlineNode?

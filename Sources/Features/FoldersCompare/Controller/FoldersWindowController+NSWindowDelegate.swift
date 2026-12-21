@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FoldersWindowController: NSWindowDelegate {
     public func windowDidBecomeMain(_: Notification) {
         Self.switchMenu()

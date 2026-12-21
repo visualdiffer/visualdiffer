@@ -6,6 +6,8 @@
 //  Copyright (c) 2021 visualdiffer.com
 //
 
+import Foundation
+
 extension CompareItem {
     /**
      * update the metadata counters

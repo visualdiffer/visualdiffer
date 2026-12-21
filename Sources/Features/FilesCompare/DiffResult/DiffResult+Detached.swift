@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import Foundation
+
 // the detached task owns the result until the stream finishes, the caller reads it
 // back only once the iteration is over
 extension DiffResult: @unchecked Sendable {}

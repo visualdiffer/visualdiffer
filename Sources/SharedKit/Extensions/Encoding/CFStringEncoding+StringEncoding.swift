@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import CoreFoundation
+
 let noStringEncoding = String.Encoding(rawValue: UInt.max - 1)
 
 extension CFStringEncoding {

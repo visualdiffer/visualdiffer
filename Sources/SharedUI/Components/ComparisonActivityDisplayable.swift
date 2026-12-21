@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
+
 // the status bar and the controls a running comparison takes over, shared by the file
 // and the folder window so the two cannot drift apart again
 @MainActor

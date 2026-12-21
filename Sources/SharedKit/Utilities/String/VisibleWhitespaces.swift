@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import Foundation
+
 class VisibleWhitespaces: NSObject {
     static let visibleTab = "\u{BB}"
     static let visibleSpace = "\u{B7}"

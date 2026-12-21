@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class FontPreferencesPanel: NSView, NSFontChanging, PreferencesPanelDataSource {
     private lazy var folderFontBox: FontBox = createFontBox(
         title: NSLocalizedString("Folder Viewer Listing", comment: ""),

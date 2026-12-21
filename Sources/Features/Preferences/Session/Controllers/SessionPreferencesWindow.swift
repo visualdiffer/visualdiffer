@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import AppKit
+
 class SessionPreferencesWindow: NSWindowController, NSTabViewDelegate, @preconcurrency PreferencesBoxDataSource {
     private lazy var tabView: NSTabView = createTabView()
     private lazy var standardButtons: StandardButtons = .init(

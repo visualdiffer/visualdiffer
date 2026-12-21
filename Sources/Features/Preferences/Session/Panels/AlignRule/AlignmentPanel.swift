@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import AppKit
+
 class AlignmentPanel: NSView, PreferencesPanelDataSource {
     weak var delegate: PreferencesBoxDataSource? {
         didSet {

@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import AppKit
+
 private let separatorWidth: CGFloat = 1.0
 private let itemSpacing: CGFloat = 6.0
 private let eolTrailingMargin: CGFloat = 6.0

@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 extension CompareItem {
     func duplicate() -> CompareItem {
         let dup = CompareItem(

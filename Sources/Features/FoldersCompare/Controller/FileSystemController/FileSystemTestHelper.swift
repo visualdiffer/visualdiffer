@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 // swiftlint:disable identifier_name force_unwrapping force_try file_length line_length
 #if DEBUG
 

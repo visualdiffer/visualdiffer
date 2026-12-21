@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class DeleteFileOperationExecutor: FileOperationExecutor, @unchecked Sendable {
     var title = NSLocalizedString("Delete", comment: "")
     var summary = NSLocalizedString("Delete selected files and folders", comment: "")

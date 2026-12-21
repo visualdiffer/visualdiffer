@@ -6,6 +6,8 @@
 //  Copyright (c) 2015 visualdiffer.com
 //
 
+import AppKit
+
 class DiffCountersItem {
     var text: String
     var color: NSColor

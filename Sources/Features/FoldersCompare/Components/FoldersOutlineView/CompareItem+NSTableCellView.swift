@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import AppKit
+
 extension NSUserInterfaceItemIdentifier.Folders {
     static let cellName = NSUserInterfaceItemIdentifier("cellName")
     static let cellSize = NSUserInterfaceItemIdentifier("cellSize")

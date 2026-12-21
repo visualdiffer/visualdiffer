@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
+
 extension VDDocumentController {
     @discardableResult
     func openBlankDocument(_ itemType: SessionDiff.ItemType) throws -> VDDocument? {

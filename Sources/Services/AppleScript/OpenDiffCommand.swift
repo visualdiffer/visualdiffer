@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import Foundation
+
 enum CommandError: Int {
     case invalidPath = 4000
     case invalidDocument

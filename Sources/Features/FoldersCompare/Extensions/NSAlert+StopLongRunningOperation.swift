@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
+
 extension NSAlert {
     static func showModalStopLongRunningOperation() -> Bool {
         NSAlert.showModalConfirm(

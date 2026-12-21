@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 extension CompareItem {
     var pathRelativeToRoot: String? {
         guard let currentPath = path else {

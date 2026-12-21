@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension NSApplication.ModalResponse {
     enum ReplaceFile: Int {
         case cancel = 1000

@@ -6,6 +6,8 @@
 //  Copyright (c) 2015 visualdiffer.com
 //
 
+import AppKit
+
 class BasePreferences: NSWindowController, NSToolbarDelegate, NSTabViewDelegate, NSWindowDelegate {
     static let prefsToolbarIdentifier = NSToolbar.Identifier("PreferencesToolbar")
     static let lastVisiblePrefTab = "lastVisiblePrefTab"

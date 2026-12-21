@@ -6,6 +6,8 @@
 //  Copyright (c) 2014 visualdiffer.com
 //
 
+import AppKit
+
 class CompareItemTableRowView: NSTableRowView {
     @objc var item: CompareItem?
 

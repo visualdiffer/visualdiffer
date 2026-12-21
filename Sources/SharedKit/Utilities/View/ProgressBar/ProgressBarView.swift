@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import AppKit
+
 class ProgressBarView: NSView {
     private static let stopButtonWidth: CGFloat = 16
     private static let stopButtonSpacing: CGFloat = 4

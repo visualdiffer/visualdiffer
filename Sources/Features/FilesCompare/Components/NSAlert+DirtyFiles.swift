@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension NSApplication.ModalResponse {
     static let saveOnlyLeft = NSApplication.ModalResponse(rawValue: 2000)
     static let saveOnlyRight = NSApplication.ModalResponse(rawValue: 2001)

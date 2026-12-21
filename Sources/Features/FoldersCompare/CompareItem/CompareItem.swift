@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 typealias CompareItemComparison = (CompareItem, CompareItem) -> ComparisonResult
 
 public class CompareItem: NSObject {

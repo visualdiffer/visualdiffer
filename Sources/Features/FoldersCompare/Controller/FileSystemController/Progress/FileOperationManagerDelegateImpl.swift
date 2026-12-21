@@ -6,6 +6,8 @@
 //  Copyright (c) 2016 visualdiffer.com
 //
 
+import Foundation
+
 class FileOperationManagerDelegateImpl: FileOperationManagerDelegate {
     private(set) weak var progressIndicatorController: ProgressIndicatorController?
 

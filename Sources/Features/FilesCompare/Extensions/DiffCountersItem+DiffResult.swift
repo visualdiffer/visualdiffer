@@ -6,6 +6,8 @@
 //  Copyright (c) 2015 visualdiffer.com
 //
 
+import Foundation
+
 extension DiffCountersItem {
     static func diffCounter(withResult result: DiffResult) -> [DiffCountersItem] {
         var items = [DiffCountersItem]()

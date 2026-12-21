@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class ExpressionBox: NSBox {
     var delegate: NSTextFieldDelegate? {
         get {

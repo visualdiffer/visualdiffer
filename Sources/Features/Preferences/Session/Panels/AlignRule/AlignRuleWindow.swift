@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import AppKit
+
 class AlignRuleWindow: NSWindow, NSTextFieldDelegate {
     enum Mode {
         case insert

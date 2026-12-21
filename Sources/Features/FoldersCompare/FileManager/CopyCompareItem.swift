@@ -6,6 +6,7 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
 import os.log
 
 // swiftlint:disable function_parameter_count file_length

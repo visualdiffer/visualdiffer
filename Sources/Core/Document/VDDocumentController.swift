@@ -6,6 +6,7 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
 import os.log
 
 enum MainMenu: Int {

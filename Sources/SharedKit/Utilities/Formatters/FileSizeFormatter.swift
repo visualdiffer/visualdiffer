@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import Foundation
+
 class FileSizeFormatter: NumberFormatter, @unchecked Sendable {
     private(set) var showInBytes = false
     private(set) var showUnitForBytes = true

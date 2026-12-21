@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
+
 /// renders the detail line text and protects the trailing line ending marker from selection and copy
 final class LineDetailTextView: NSTextView {
     private static let minimumLineEndingContrast: CGFloat = 2.6

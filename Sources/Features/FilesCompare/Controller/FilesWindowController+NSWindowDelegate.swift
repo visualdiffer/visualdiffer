@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 // The amount of seconds the message text stay visible on status bar before restoring the counters
 let statusBarShowMessageTimeoutPrefName = "filesStatusBarShowMessageTimeout"
 

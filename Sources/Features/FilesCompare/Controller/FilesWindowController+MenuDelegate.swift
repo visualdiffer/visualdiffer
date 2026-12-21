@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FilesWindowController: NSMenuDelegate, NSMenuItemValidation {
     public func menuNeedsUpdate(_ menu: NSMenu) {
         if menu.identifier == .Files.openWithToolbarMenu {

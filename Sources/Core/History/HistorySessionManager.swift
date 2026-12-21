@@ -6,6 +6,8 @@
 //  Copyright (c) 2015 visualdiffer.com
 //
 
+import Foundation
+import CoreData
 import os.log
 
 class HistorySessionManager: @unchecked Sendable {

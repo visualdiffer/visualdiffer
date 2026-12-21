@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension ExpressionBox {
     static var defaultRightExpressionMenu: NSMenu {
         let menu = NSMenu()

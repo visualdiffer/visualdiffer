@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class ConsoleToolbarView: NSView {
     @objc let clearButton: NSButton
     @objc let hideButton: NSButton

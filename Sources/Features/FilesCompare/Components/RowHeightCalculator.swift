@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 @MainActor
 protocol RowHeightDataSource: AnyObject {
     var lineNumberWidth: CGFloat { get }

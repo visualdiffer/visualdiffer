@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 private let bottomBarInset: CGFloat = 3
 
 class FolderPanelView: TablePanelView<FoldersOutlineView, NSTextField> {

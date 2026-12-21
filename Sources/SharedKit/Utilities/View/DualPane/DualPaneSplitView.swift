@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 // size used until the user resizes the collapsable pane
 private let defaultCollapsablePaneSize: CGFloat = 120
 

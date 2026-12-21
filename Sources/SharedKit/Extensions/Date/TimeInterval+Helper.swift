@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import Foundation
+
 extension TimeInterval {
     func format() -> String {
         if self < 60 {

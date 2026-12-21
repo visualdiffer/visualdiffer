@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FilesWindowController: ComparisonActivityDisplayable {
     var lockedScopeBar: ScopeBarView {
         scopeBar

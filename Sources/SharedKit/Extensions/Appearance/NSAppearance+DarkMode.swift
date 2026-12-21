@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import AppKit
+
 extension NSAppearance {
     static var isDarkMode: Bool {
         if #available(macOS 10.14, *) {

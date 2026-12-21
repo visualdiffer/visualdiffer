@@ -6,6 +6,8 @@
 //  Copyright (c) 2016 visualdiffer.com
 //
 
+import Foundation
+
 @objc
 protocol FileOperationManagerDelegate: AnyObject {
     func waitPause(for fileManager: FileOperationManager)

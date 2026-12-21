@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 /**
  * Used to inform when expansion/collapse is done on FoldersOutlineView
  * This is necessary to minimize the times the updates to UI (bottom bar) are called

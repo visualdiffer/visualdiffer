@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 // swiftlint:disable file_length
 extension FoldersWindowController {
     // swiftlint:disable:next function_body_length

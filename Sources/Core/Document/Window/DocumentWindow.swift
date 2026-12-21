@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class DocumentWindow: NSWindow, FileDropImageViewDelegate, HistoryControllerDelegate {
     private var isFoldersDiff = false
     // if true the user changed values from sessionPreferencesSheet

@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 let defaultTabWidth = 4
 
 enum FileColorAttribute: String {

@@ -7,6 +7,7 @@
 //
 
 #if SPARKLE_ENABLED
+    import AppKit
     import Sparkle
 
     class AppUpdater {

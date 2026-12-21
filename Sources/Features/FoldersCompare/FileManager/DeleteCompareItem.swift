@@ -6,8 +6,10 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
 import os.log
 
+// swiftlint:disable file_length
 class DeleteCompareItem {
     struct DeleteResult {
         var srcRoot: CompareItem?
@@ -398,3 +400,5 @@ class DeleteCompareItem {
         #endif
     }
 }
+
+// swiftlint:enable file_length

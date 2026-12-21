@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class CompareItemTableCellView: NSView {
     lazy var text: NSTextField = createTextField()
     var icon: NSImageView?

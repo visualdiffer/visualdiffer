@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class TouchFileOperationExecutor: FileOperationExecutor, @unchecked Sendable {
     var title = NSLocalizedString("Run", comment: "")
     var summary = NSLocalizedString("Set Modification Date for files and folders", comment: "")

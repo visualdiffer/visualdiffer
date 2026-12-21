@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class LinkButton: NSButton {
     init(title: String, target: AnyObject? = nil, action: Selector? = nil) {
         super.init(frame: .zero)

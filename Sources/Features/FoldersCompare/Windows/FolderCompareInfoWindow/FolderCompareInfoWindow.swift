@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import AppKit
+
 class FolderCompareInfoWindow: NSWindow, NSOutlineViewDataSource, NSOutlineViewDelegate {
     var leftRoot: CompareItem?
     var comparatorOptions: ComparatorOptions = []

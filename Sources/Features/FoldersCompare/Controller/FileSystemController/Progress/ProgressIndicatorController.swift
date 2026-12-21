@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 class ProgressIndicatorController: NSWindowController {
     var sizeLeft: Int64 = 0 {
         didSet {

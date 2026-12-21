@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import AppKit
+
 enum AppNameAttributeKey: String {
     case preferred = "appNamePreferred"
     case system = "appNameSystem"

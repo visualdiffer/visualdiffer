@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class TouchPickersStackView: NSStackView {
     private let datePickers: DatePickersStackView
     private let timePickers: DatePickersStackView

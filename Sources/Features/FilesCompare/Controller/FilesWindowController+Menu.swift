@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FilesWindowController {
     private static func editMenu() -> NSMenu {
         let editMenu = NSMenu(title: NSLocalizedString("Edit", comment: ""))

@@ -6,6 +6,8 @@
 //  Copyright (c) 2015 visualdiffer.com
 //
 
+import AppKit
+
 extension DiffLine {
     var colors: ColorSet? {
         let color: FileColorAttribute = mode == .merged ? .merged : type.color

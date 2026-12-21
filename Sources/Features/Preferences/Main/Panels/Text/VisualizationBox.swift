@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class VisualizationBox: PreferencesBox, NSTextFieldDelegate {
     private lazy var tabWidthTitle: NSTextField = createTabWidthTitle()
     private lazy var tabWidthInput: NSTextField = createTabWidthInput()

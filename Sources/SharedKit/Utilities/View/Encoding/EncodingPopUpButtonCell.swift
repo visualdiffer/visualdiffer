@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 private let wantsAutomaticTag = -1
 
 class EncodingPopUpButtonCell: NSPopUpButtonCell {

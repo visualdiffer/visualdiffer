@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import AppKit
+
 extension FoldersOutlineView {
     func showSelectedInFinder() {
         var paths = [String]()

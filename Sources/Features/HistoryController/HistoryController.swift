@@ -6,6 +6,7 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import AppKit
 import os.log
 
 @MainActor

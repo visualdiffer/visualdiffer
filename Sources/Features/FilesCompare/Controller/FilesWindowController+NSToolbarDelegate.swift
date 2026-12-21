@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension NSToolbarItem.Identifier {
     enum Files {
         static let copyLines = NSToolbarItem.Identifier("CopyLines")

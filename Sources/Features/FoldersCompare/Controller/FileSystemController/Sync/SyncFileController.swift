@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 class SyncFileController: FileSystemController<SyncFileOperationExecutor> {
     private lazy var syncOptionsView: NSStackView = createOptionsView()
 

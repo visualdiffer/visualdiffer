@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 class FileThumbnailView: NSView {
     var diffResult: DiffResult?
     var view: FilesTableView?

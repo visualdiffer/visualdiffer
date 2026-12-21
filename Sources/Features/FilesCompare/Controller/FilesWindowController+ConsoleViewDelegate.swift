@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
+
 extension FilesWindowController: ConsoleDisplayable {
     var consoleFocusView: NSView {
         lastUsedView

@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 @objc
 protocol PathControlDelegate: NSPathControlDelegate {
     @objc

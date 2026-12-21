@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
+
 struct ScopeBarItemModel {
     let identifier: String
     let title: String

@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import AppKit
+
 /*
  * Hold the selected text range set when the field loses focus.
  * If user clicks on attached popup menu while this field hasn't the focus

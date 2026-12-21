@@ -6,6 +6,7 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
 import os.log
 
 extension Logger {

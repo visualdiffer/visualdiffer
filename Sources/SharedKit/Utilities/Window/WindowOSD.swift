@@ -6,6 +6,8 @@
 //  Copyright (c) 2014 visualdiffer.com
 //
 
+import AppKit
+
 class WindowOSD: NSWindow, NSAnimationDelegate {
     static let defaultOSDImageSize = NSSize(width: 56, height: 94)
     private static let textColor = NSColor.white

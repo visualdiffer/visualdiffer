@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class DifferenceCounters: NSTextField {
     private var counter: DiffCountersTextFieldCell
 

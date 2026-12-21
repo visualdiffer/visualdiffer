@@ -6,6 +6,9 @@
 //  Copyright (c) 2016 visualdiffer.com
 //
 
+import Foundation
+import CoreData
+
 // keep the same entity name that Core Data expects from the model file
 // the attribute @objc is necessary to work correctly in Swift
 @objc(HistoryEntity)

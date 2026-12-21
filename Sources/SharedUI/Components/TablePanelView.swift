@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class TablePanelView<T: NSTableView & DisplayPositionable & ViewLinkable<T>, BottomBarView: NSView>: NSView {
     var side: DisplaySide = .left {
         didSet {

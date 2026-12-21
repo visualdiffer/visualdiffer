@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import AppKit
+
 extension String {
     func highlights(
         _ ranges: [Range<Self.Index>],

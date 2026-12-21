@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class FileComparisonBox: PreferencesBox {
     private let stackView: NSStackView
 

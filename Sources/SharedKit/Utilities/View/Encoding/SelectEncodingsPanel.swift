@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class SelectEncodingsPanel: NSWindow, NSTableViewDataSource, NSTableViewDelegate {
     private let titleText = NSTextField.hintWithTitle(NSLocalizedString("Select encodings to show on the main list", comment: ""))
 

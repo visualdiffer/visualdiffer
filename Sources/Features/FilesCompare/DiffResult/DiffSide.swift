@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 class DiffSide {
     private(set) var lines: [DiffLine] = []
     var eol: EndOfLine = .unix

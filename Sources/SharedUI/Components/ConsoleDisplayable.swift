@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
+
 // the console pane is laid out by the splitter, so its frame is still the seed one when the
 // constraints are first evaluated and it must already clear the height its own content needs,
 // or that first pass is unsatisfiable and causes AppKit to log a conflict

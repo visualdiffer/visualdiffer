@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FilesWindowController {
     func createDifferenceCounters() -> DifferenceCounters {
         let view = DifferenceCounters(frame: .zero)

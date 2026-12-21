@@ -6,7 +6,7 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
-import Foundation
+import AppKit
 
 class ActionBarView: NSStackView {
     lazy var firstButton: NSButton = createButton(image: NSImage(named: NSImage.addTemplateName))

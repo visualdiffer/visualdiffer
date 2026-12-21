@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 struct DirectoryOptions: OptionSet {
     let rawValue: Int
 

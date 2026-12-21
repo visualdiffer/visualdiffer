@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension NSToolbarItem.Identifier {
     enum Folders {
         static let comparisonList = NSToolbarItem.Identifier("ComparisonList")

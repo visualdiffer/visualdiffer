@@ -6,6 +6,7 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import AppKit
 import os.log
 
 public protocol DocumentWindowControllerDelegate: AnyObject {

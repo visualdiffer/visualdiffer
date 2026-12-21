@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import Foundation
+
 extension NSError {
     func format(withPath path: String) -> String {
         switch domain {

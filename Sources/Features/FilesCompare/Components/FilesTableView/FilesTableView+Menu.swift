@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import AppKit
+
 @objc
 protocol FilesTableViewContextMenu {
     func copyFileNames(_ sender: AnyObject?)

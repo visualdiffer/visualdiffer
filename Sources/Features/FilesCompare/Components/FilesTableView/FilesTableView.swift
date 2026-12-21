@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import AppKit
+
 @MainActor
 protocol FilesTableViewDelegate: NSTableViewDelegate {
     func setLastUsedViewResponder(_ view: FilesTableView)

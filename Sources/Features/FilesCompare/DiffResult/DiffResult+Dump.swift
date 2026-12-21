@@ -7,6 +7,7 @@
 //
 
 // periphery:ignore:all
+import Foundation
 
 #if DEBUG
 

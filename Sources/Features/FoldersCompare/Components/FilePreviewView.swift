@@ -6,6 +6,7 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
 import Quartz
 
 class FilePreviewView: NSView {

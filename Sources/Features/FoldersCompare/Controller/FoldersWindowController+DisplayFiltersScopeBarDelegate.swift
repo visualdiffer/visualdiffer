@@ -6,8 +6,14 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 extension FoldersWindowController: @preconcurrency DisplayFiltersScopeBarDelegate {
-    func displayFiltersScopeBar(_: DisplayFiltersScopeBar, action: DisplayFiltersScopeBarAction, options: [DisplayFiltersScopeBarAttributeKey: Any]?) {
+    func displayFiltersScopeBar(
+        _: DisplayFiltersScopeBar,
+        action: DisplayFiltersScopeBarAction,
+        options: [DisplayFiltersScopeBarAttributeKey: Any]?
+    ) {
         switch action {
         case .selectFilter:
             select(displayOptions: options?[.filterFlagsDisplayFilters] as? NSNumber)

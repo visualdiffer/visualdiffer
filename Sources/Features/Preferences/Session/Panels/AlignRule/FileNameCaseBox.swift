@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class FileNameCaseBox: PreferencesBox {
     private lazy var alignPopup: NSPopUpButton = {
         let view = NSPopUpButton(frame: .zero, pullsDown: true)

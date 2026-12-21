@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class PreferencesBox: NSBox {
     static let minPopupWidth: CGFloat = 140
 

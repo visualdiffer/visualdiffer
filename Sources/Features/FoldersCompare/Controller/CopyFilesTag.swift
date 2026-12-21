@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
+
 enum CopyFilesTag: Int {
     case fileContents = 0
     case finderMetadataOnly = 1

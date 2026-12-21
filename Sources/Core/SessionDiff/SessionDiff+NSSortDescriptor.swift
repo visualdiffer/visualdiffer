@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import Foundation
+
 extension NSSortDescriptor {
     enum SessionDiff: String {
         case name = "fileName"

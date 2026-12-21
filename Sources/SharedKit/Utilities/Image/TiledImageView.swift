@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 final class TiledImageView: NSView {
     var image: NSImage? {
         didSet { needsDisplay = true }

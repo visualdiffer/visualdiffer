@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 public class VisibleItem: NSObject {
     var item: CompareItem
     var linkedItem: VisibleItem?

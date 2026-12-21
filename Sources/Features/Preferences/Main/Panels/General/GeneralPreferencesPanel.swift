@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class GeneralPreferencesPanel: NSView, PreferencesPanelDataSource {
     private var appearanceBox: AppearanceBox
     private var preferredEditorBox: PreferredEditorBox

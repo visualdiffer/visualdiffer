@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 public protocol FileOperationExecutor<TPayload>: Sendable {
     associatedtype TPayload: Sendable
 

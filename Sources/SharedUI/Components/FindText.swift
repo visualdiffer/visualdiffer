@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 protocol FindTextDelegate: AnyObject {
     func find(findText: FindText, searchPattern pattern: String) -> Bool
     func find(findText: FindText, moveToMatchIndex index: Int) -> Bool

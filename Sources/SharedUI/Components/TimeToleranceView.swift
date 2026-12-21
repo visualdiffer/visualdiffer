@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class TimeToleranceView: NSView, NSTextFieldDelegate {
     private lazy var inputText: NSTextField = createInputText()
     private lazy var stepper: NSStepper = createStepper()

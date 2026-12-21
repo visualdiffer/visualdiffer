@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class FolderViewBox: PreferencesBox {
     override init(title: String) {
         super.init(title: title)

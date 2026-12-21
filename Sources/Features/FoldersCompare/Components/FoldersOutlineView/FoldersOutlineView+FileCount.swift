@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 struct FileCountInfo {
     let fileCount: Int
     let size: Int64

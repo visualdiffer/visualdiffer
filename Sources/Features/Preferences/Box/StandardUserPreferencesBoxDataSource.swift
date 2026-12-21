@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 class StandardUserPreferencesBoxDataSource: NSObject, PreferencesBoxDataSource {
     func preferenceBox(
         _: PreferencesBox,

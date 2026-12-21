@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 extension SessionDiff.ItemType {
     /**
      * Throw error if paths aren't both of same type (both folders or both files) or don't exist

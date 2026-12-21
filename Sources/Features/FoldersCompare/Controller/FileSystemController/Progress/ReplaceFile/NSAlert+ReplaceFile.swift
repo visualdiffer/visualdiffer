@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 @MainActor
 private struct ViewItemConfiguration {
     let key: ReplaceFileAttributeKey

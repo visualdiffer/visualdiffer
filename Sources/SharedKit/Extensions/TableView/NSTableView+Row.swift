@@ -6,7 +6,7 @@
 //  Copyright (c) 2015 visualdiffer.com
 //
 
-import Foundation
+import AppKit
 
 extension NSTableView {
     // Select the row or the closest to it, return the closest row or the original value

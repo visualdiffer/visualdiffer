@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class FileSessionPreferencesWindow: NSWindowController, NSTabViewDelegate {
     private lazy var tabView: NSTabView = createTabView()
     private lazy var standardButtons: StandardButtons = .init(

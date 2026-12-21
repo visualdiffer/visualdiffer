@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 public extension DisplayOptions {
     init(number: NSNumber?) {
         self.init(rawValue: number?.intValue ?? 0)

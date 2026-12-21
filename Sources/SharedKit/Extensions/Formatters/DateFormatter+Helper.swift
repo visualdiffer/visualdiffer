@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 @objc
 extension DateFormatter {
     func widthOfLongestDateStringWithLevel(attrs: [NSAttributedString.Key: Any]) -> CGFloat {

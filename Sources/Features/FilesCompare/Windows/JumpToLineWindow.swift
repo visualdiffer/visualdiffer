@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 class JumpToLineWindow: NSWindow, NSWindowDelegate, NSSearchFieldDelegate {
     var side: DisplaySide = .left
     var lineNumber = -1

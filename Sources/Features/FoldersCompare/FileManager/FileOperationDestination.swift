@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import Foundation
+
 // source/destination base pair used to create destination directories
 typealias DirectoryBase = (srcBaseDir: URL, destBaseDir: URL)
 

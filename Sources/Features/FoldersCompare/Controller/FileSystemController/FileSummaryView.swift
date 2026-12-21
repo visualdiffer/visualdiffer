@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class FileSummaryView: NSStackView {
     lazy var folderTotalText = createFolderTotalText()
     lazy var fileTotalText = createFileTotalText()

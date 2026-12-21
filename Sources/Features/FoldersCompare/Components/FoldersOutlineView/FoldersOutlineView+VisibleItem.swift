@@ -6,6 +6,8 @@
 //  Copyright (c) 2021 visualdiffer.com
 //
 
+import AppKit
+
 extension FoldersOutlineView {
     func getSelectedVisibleItems(_ includesSelected: Bool) -> [VisibleItem] {
         var arr = [VisibleItem]()

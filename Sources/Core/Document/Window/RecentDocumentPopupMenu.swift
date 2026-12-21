@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 private let showRecentDocumentsListPrefName = "showRecentDocumentsList"
 
 class RecentDocumentPopupMenu: PopUpButtonURL, NSMenuDelegate {

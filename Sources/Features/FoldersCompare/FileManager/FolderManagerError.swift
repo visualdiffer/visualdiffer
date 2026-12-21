@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 public enum FolderManagerError: Error {
     case nilPath
     case destinationContainsSelectedSource

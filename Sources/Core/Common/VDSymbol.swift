@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 // images still backed by png assets
 let VDImageNameEmpty = NSImage.Name("empty")
 

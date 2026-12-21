@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class SaveFileAccessoryView: NSView {
     private let leftButton: NSButton
     private let rightButton: NSButton

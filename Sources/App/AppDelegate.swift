@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 @main
 class AppDelegate: NSObject, NSApplicationDelegate {
     #if SPARKLE_ENABLED

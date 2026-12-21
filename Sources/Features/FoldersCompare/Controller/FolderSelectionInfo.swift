@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 struct SelectionType: OptionSet {
     let rawValue: Int
 

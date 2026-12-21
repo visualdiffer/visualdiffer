@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
+
 @MainActor
 struct ExternalFileOperationContext {
     let srcBaseDir: URL

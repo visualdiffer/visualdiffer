@@ -6,6 +6,8 @@
 //  Copyright (c) 2026 visualdiffer.com
 //
 
+import AppKit
+
 class FileDifferenceNavigatorBox: PreferencesBox {
     private let stackView = NSStackView.preferencesStackView()
 

@@ -6,6 +6,8 @@
 //  Copyright (c) 2021 visualdiffer.com
 //
 
+import AppKit
+
 // The delegate validateToolbarItem is called only for Image View Toolbar items
 // so we need to subclass it and apply the custom validation
 // see "View item validation" at

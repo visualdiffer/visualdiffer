@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class PreferencesCheckbox: NSButton {
     private(set) var prefName: CommonPrefs.Name
     private(set) var isNegated = false

@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 extension SessionDiff {
     func comparator(
         withDelegate delegate: ItemComparatorDelegate,

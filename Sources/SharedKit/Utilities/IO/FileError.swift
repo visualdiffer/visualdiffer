@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 public enum FileError: Error, Equatable {
     case symlinkLoop(path: String)
     case createSymLink(path: String)

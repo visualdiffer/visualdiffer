@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 class ConfirmReplace {
     let yesToAll: Bool
     let noToAll: Bool

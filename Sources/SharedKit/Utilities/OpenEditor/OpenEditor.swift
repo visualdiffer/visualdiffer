@@ -6,6 +6,7 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
 import os.log
 
 struct OpenEditor {

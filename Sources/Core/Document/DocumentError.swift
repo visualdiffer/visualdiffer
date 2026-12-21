@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 enum DocumentError: Error {
     case invalidSessionData
     case unknownSessionType

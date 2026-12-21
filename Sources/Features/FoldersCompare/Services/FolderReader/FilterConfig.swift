@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 public struct FilterConfig {
     public let showFilteredFiles: Bool
     public let hideEmptyFolders: Bool

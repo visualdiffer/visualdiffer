@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import AppKit
+
 // minimum heights of the two panes of the console splitter
 private let filePanelsMinHeight: CGFloat = 160.0
 private let consoleMinHeight: CGFloat = 80.0

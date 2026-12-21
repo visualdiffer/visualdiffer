@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import AppKit
+
 class DisplayFiltersPopUpButtonCell: NSPopUpButtonCell {
     override init(textCell stringValue: String, pullsDown pullDown: Bool) {
         super.init(textCell: stringValue, pullsDown: pullDown)

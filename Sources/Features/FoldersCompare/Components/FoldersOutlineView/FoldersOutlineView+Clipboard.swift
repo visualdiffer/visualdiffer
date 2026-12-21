@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import AppKit
+
 @objc
 extension FoldersOutlineView {
     func copySelectedAsFileNames() {

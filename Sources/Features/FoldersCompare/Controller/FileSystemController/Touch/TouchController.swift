@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import AppKit
+
 class TouchController: FileSystemController<TouchFileOperationExecutor> {
     enum TouchDateFromSource: Int {
         case otherSide

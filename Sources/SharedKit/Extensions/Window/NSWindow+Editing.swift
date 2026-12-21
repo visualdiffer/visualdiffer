@@ -6,6 +6,8 @@
 //  Copyright (c) 2015 visualdiffer.com
 //
 
+import AppKit
+
 // Copied from https://red-sweater.com/blog/229/stay-responsive
 // see http://stackoverflow.com/questions/14049913/update-property-bound-from-text-field-without-needing-to-press-enter
 // This category allows to update text field's bindings without pressing enter or changing first responder

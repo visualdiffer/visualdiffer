@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FilesWindowController {
     func alertSaveDirtyFiles() -> Bool {
         if !leftView.isDirty, !rightView.isDirty {

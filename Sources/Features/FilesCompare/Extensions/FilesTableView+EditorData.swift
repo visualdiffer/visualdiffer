@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FilesTableView {
     func editorData(_ sessionDiff: SessionDiff) -> OpenEditorAttribute? {
         let path = switch side {

@@ -6,6 +6,8 @@
 //  Copyright (c) 2017 visualdiffer.com
 //
 
+import AppKit
+
 class PopUpButtonURL: NSPopUpButton {
     init(
         title: String,

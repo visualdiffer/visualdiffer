@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import AppKit
+
 class DualPaneSplitViewDelegate: NSObject, NSSplitViewDelegate {
     var minFirstPaneSize: CGFloat = 0
     var minSecondPaneSize: CGFloat = 0

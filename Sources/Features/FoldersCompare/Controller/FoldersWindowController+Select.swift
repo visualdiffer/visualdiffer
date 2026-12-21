@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 public struct SelectionSide: OptionSet, Sendable {
     public let rawValue: Int
 

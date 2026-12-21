@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 extension ItemComparator {
     /**
      * Determine the comparison to apply (timestamp, size, ...) based on the comparatorOptions value

@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class ColoredFoldersManager: NSObject, @unchecked Sendable {
     private let queue = DispatchQueue(label: "com.visualdiffer.colored.folders", attributes: .concurrent)
     private var foldersColors: [String: NSImage]

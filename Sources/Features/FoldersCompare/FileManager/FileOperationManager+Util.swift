@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 extension FileOperationManager {
     func canRemoveDirectory(_ item: CompareItem) -> Bool {
         if !filterConfig.followSymLinks, item.isSymbolicLink {

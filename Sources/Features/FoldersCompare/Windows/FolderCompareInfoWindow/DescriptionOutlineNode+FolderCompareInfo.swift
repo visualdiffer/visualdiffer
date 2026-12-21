@@ -6,6 +6,8 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
+import Foundation
+
 extension DescriptionOutlineNode {
     private func appendChild(
         pattern: String,

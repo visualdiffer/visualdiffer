@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 public extension URL {
     func isFileDirectory() throws -> Bool {
         let resources = try resourceValues(forKeys: [.isDirectoryKey])

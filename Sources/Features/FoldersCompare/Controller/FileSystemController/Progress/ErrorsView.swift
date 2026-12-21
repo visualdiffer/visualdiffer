@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 class ErrorsView: NSStackView {
     private(set) var errors: [NSError] = []
 

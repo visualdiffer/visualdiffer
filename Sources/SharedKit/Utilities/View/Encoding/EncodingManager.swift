@@ -6,7 +6,7 @@
 //  Copyright (c) 2012 visualdiffer.com
 //
 
-import Foundation
+import AppKit
 import CoreFoundation
 
 private let encodingsPrefName = "userEncodings"

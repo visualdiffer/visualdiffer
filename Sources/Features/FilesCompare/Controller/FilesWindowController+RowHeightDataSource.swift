@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FilesWindowController: RowHeightDataSource {
     var tableFont: NSFont {
         currentFont

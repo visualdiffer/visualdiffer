@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import Foundation
+
 /**
  * This is a wrapper used in async calls, it is Sendable
  */

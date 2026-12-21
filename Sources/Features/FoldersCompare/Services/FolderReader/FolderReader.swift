@@ -6,6 +6,8 @@
 //  Copyright (c) 2013 visualdiffer.com
 //
 
+import AppKit
+
 public class FolderReader: @unchecked Sendable {
     private let fileManager = FileManager.default
 

@@ -6,6 +6,8 @@
 //  Copyright (c) 2025 visualdiffer.com
 //
 
+import AppKit
+
 extension FilesWindowController: PathControlDelegate {
     func pathControl(_ pathControl: PathControl, willContextMenu menu: NSMenu) {
         guard let url = pathControl.url else {

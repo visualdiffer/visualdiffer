@@ -6,6 +6,8 @@
 //  Copyright (c) 2010 visualdiffer.com
 //
 
+import Foundation
+
 public protocol ItemComparatorDelegate: AnyObject {
     func isRunning(_ comparator: ItemComparator) -> Bool
 }

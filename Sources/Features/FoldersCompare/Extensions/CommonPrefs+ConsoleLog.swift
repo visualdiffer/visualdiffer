@@ -6,6 +6,8 @@
 //  Copyright (c) 2020 visualdiffer.com
 //
 
+import AppKit
+
 enum LogLevel: Int {
     case info = 1
     case warning

@@ -6,6 +6,8 @@
 //  Copyright (c) 2011 visualdiffer.com
 //
 
+import AppKit
+
 struct LineNumberCellData {
     let separatorWidth: CGFloat = 1.0
     let leftWidth: CGFloat = 10.0
